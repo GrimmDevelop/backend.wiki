@@ -22,7 +22,7 @@ Unter Windows muss der entsprechende Host für die Entwicklung (z.B. grimm.test)
 
 # Sonstiges
 
-SSH auschecken
+SSH auschecken und eigenen Entwicklungsbranch erstellen (my-new-feature entsprechend ersetzen)
 ```
 git clone git@github.com:GrimmDevelop/backend.git
 git checkout origin/dev
